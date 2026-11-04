@@ -12,6 +12,9 @@ After investigating and correcting the setup, I successfully resolved the intera
 # # 
 <img width="512" height="227" alt="HoldingScreen" src="https://github.com/user-attachments/assets/5b4127da-4a5f-40d4-a232-13e5cb33ca9e" />
 
+<img width="504" height="1304" alt="IMG_4496" src="https://github.com/user-attachments/assets/d75c0ddf-9ea6-426a-ad0f-5cabef8a0a17" />
+
+
 
 # ((*2. Settings Scene and Navigation*))
 
@@ -28,7 +31,11 @@ I attached the script to the Switcher GameObject and assigned the panel referenc
 I tested the navigation in Play mode and confirmed that all four sections could be accessed successfully. This showed that the panel switching system was working as intended.
 
 <img width="584" height="275" alt="Screenshot 2026-11-04 172954" src="https://github.com/user-attachments/assets/f00f5dda-7ddc-4e8e-8dbd-93ea2cbef334" />
+
 <img width="472" height="581" alt="settingsmenucontroller" src="https://github.com/user-attachments/assets/7087d890-61a3-460e-ad29-d0e98dca1c8e" />
+
+<img width="1620" height="1108" alt="IMG_4497" src="https://github.com/user-attachments/assets/76c88edb-a52c-4ed9-85fc-35ae9ac788db" />
+
 
 
 # ((*3. Graphics Settings Implementation*))
@@ -68,6 +75,9 @@ Whenever a player changes a graphics setting, the script updates the relevant va
 I tested this by changing the graphics dropdowns and Motion Blur toggle, stopping Play mode and starting it again. The selections were remembered successfully. This confirmed that the saving and loading system was working correctly during testing.
 
 <img width="403" height="611" alt="JSON Save" src="https://github.com/user-attachments/assets/5e03ac17-9350-48bf-8869-7eb0e1568ebd" />
+
+
+<img width="1010" height="2576" alt="IMG_4498" src="https://github.com/user-attachments/assets/9435da35-c7c6-4473-aab6-650de57648de" />
 
 
 # ((*5. Investigating the Rendering Pipeline*))
